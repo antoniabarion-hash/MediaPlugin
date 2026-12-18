@@ -1,0 +1,13 @@
+name: MediaPlugin
+version: 1.0
+main: me.media.MediaPlugin
+api-version: '1.21'
+description: Rank MEDIA temporario com icone
+commands:
+  media:
+    description: Da o rank MEDIA por X dias
+    usage: /media <nick> <dias|remover>
+    permission: media.admin
+permissions:
+  media.admin:
+    default: op
